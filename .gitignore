@@ -1,0 +1,27 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# PyInstaller generated binaries and metadata
+*.manifest
+*.spec.bak
+DEMO/roslander_jetson_collect_20260508/exe_release/*.exe
+
+# Generated diagnostic packages
+DEMO/roslander_jetson_collect_20260508/diagnostic_packages/*.tar.gz
